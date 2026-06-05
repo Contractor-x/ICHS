@@ -11,6 +11,8 @@ import logging
 from ..ml.models import ImageModel, TextModel
 from ..ml.data_processor import DataProcessor
 
+import utils.transport
+import utils.session
 app = FastAPI(title="ICHS API", version="0.1.0")
 
 # CORS middleware for frontend communication

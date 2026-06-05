@@ -135,7 +135,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -221,3 +220,4 @@ coverage/
 
 /datasets 
 
+config.bat

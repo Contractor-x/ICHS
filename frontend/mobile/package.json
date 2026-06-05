@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
-    "dev": "expo start --offline --clear",
-    "dev:offline": "expo start --offline",
-    "dev:tunnel": "expo start --tunnel",
-    "start": "expo start",
+    "dev": "node init && expo start --offline --clear",
+    "dev:offline": "node init && expo start --offline",
+    "dev:tunnel": "node init && expo start --tunnel",
+    "start": "node init && expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web"
